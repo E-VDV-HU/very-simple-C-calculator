@@ -23,7 +23,7 @@ int main()
 {
 	int choice;
 	double doublechoice1; //for calc
-	double intchoice2;
+	double doublechoice2;
 	do
 	{
 		std::cout << "=== Calculator ===\n\n1. Addition\n2. Subtraction\n3. Multiplication\n4. Division\n5. Exit\n\nChoose an option :\n> ";
@@ -41,12 +41,12 @@ int main()
 				return 1;
 			}
 			std::cout << "number 2?\n> ";
-			std::cin >> intchoice2;
+			std::cin >> doublechoice2;
 			if (std::cin.fail()) {
 				std::cout << "Not a number!";
 				return 1;
 			}
-			std::cout << doublechoice1 << " + " << intchoice2 << " = " << add(doublechoice1,intchoice2) << "\n\n\n";
+			std::cout << doublechoice1 << " + " << doublechoice2 << " = " << add(doublechoice1,doublechoice2) << "\n\n\n";
 			break;
 		case 2:
 			std::cout << "number 1?\n> ";
@@ -56,12 +56,12 @@ int main()
 				return 1;
 			}
 			std::cout << "number 2?\n> ";
-			std::cin >> intchoice2;
+			std::cin >> doublechoice2;
 			if (std::cin.fail()) {
 				std::cout << "Not a number!";
 				return 1;
 			}
-			std::cout << doublechoice1 << " - " << intchoice2 << " = " << subtract(doublechoice1,intchoice2) << "\n\n\n";
+			std::cout << doublechoice1 << " - " << doublechoice2 << " = " << subtract(doublechoice1,doublechoice2) << "\n\n\n";
 			break;
 		case 3:
 			std::cout << "number 1?\n> ";
@@ -71,12 +71,12 @@ int main()
 				return 1;
 			}
 			std::cout << "number 2?\n> ";
-			std::cin >> intchoice2;
+			std::cin >> doublechoice2;
 			if (std::cin.fail()) {
 				std::cout << "Not a number!";
 				return 1;
 			}
-			std::cout << doublechoice1 << " X " << intchoice2 << " = " << multiply(doublechoice1,intchoice2) << "\n\n\n";
+			std::cout << doublechoice1 << " X " << doublechoice2 << " = " << multiply(doublechoice1,doublechoice2) << "\n\n\n";
 			break;
 		case 4:
 			std::cout << "number 1?\n> ";
@@ -86,14 +86,14 @@ int main()
 				return 1;
 			}
 			std::cout << "number 2?\n> ";
-			std::cin >> intchoice2;
+			std::cin >> doublechoice2;
 			if (std::cin.fail()) {
 				std::cout << "Not a number!";
 				return 1;
 			}
 
 			try {
-				std::cout << doublechoice1 << " / " << intchoice2 << " = " << divide(doublechoice1,intchoice2 << "\n\n\n";
+				std::cout << doublechoice1 << " / " << doublechoice2 << " = " << divide(doublechoice1,doublechoice2) << "\n\n\n";
 			} catch (const std::invalid_argument& e) {
 				std::cout << e.what();
 			};
